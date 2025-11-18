@@ -1,0 +1,39 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+*.DS_Store
+*.atom/
+.buildlog
+.sublime-project
+.sublime-workspace
+*.tmLanguage.cache
+*.tmPreferences.cache
+*.history
+
+# IntelliJ
+*.iml
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Build directory
+build/
+
+# Platform-specific files
+/android/local.properties
+/android/.gradle/
+/ios/Pods/
+/ios/Flutter/ephemeral/
+/windows/flutter/ephemeral/
+/linux/flutter/ephemeral/
+/macos/Flutter/ephemeral/
